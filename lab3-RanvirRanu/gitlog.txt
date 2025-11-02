@@ -1,0 +1,65 @@
+commit 988099b8f2e36ad2cae686b35ef41b4c3184eada
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Fri Oct 31 15:58:46 2025 -0400
+
+    update reade
+
+commit 2b9b8d11fb888923c464ac0e9e8402ed92c612a0
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Fri Oct 31 15:56:53 2025 -0400
+
+    Final edits + comments
+
+commit 92a12383c0910531990154935bcbfca159e088dd
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Fri Oct 31 15:52:39 2025 -0400
+
+    Errortesting, does not recognize course
+
+commit 6226b3667ab01de1b20150b87b7fa78856d271a4
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Fri Oct 31 15:43:41 2025 -0400
+
+    Update lab3.js
+
+commit 7ed99dbbad3810b18f067575dd0b7342eceb394e
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Fri Oct 31 11:56:59 2025 -0400
+
+    Website works now! Form testing now
+    
+    Saves classes, nothing else
+
+commit 0a3fc4be46de0d584cb6d18b13e7e3f409f32d80
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Fri Oct 31 11:04:09 2025 -0400
+
+    Bug fixes, does not save to json
+
+commit 19e3327dc84a1a0b8f747beaf00dd15ed1212648
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Thu Oct 30 17:06:15 2025 -0400
+
+    AWs bug testing, not visible
+
+commit c1635102175be3c767beb7593a81b963585fc3c5
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Thu Oct 30 16:54:28 2025 -0400
+
+    Name updates
+    
+    And some small bugchanges
+
+commit e3da20d8265f0e9b655fa264d8972caf8b114f13
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Thu Oct 30 16:19:42 2025 -0400
+
+    Testing upload to AWS
+    
+    Making sure i can pull fro git
+
+commit 37549ee2102f2dfe7edbaab3522b6e2ec8c8a718
+Author: github-classroom[bot] <66690702+github-classroom[bot]@users.noreply.github.com>
+Date:   Tue Oct 7 16:34:12 2025 +0000
+
+    Initial commit

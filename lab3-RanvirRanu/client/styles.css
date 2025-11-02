@@ -1,0 +1,12 @@
+body{font-family:Segoe UI,Roboto,Arial; margin:18px; color:#111; background:#f6f8fb}
+header h1{margin:0 0 14px 0}
+main{display:grid; grid-template-columns: 1fr 1fr; gap:14px}
+.card{background:#fff; padding:12px; border-radius:8px; box-shadow:0 1px 6px rgba(0,0,0,0.06)}
+form input{padding:6px; margin:4px 6px 8px 0; border:1px solid #ddd; border-radius:6px}
+form button{padding:6px 10px; margin:4px; border-radius:6px; border:none; background:#0077cc; color:#fff; cursor:pointer}
+.small{font-size:0.9rem}
+button.small{margin-left:6px; background:#eee; color:#111; padding:4px 8px; border-radius:6px}
+.courseRow, .sheetCard, .slotCard{padding:6px 0; border-bottom:1px dashed #eee; display:flex; justify-content:space-between; align-items:center}
+#membersList li{display:flex; justify-content:space-between; padding:4px 0}
+
+
