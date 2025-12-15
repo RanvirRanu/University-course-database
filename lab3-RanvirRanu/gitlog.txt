@@ -1,3 +1,37 @@
+commit 38c430ee81b428c7ab216d05d8d215ab61c6f3ad
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Sun Nov 30 16:44:53 2025 -0500
+
+    final!
+    
+    Done
+
+commit e0e74c89d039a09494714126862fe1c77575b7bd
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Sun Nov 30 15:54:17 2025 -0500
+
+    Some ui changes, hopefully server work clean
+
+commit 3f8d1684ceb54eb030c6eebfca0545a7178a8ab3
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Sun Nov 30 15:38:47 2025 -0500
+
+    bccrypt issues - fixed
+
+commit f0248a7663ea5a0bd0036346df95d8cda183f796
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Sun Nov 30 15:15:57 2025 -0500
+
+    Bugfixs in auth.js - Hash
+    
+    does not recognice hash
+
+commit 032611fb15e3d733f95497b697466164951b54bc
+Author: Ranvir Singh Ranu <rranu@uwo.ca>
+Date:   Sun Nov 30 14:40:56 2025 -0500
+
+    Pushin code to AWS, Testing server code
+
 commit 988099b8f2e36ad2cae686b35ef41b4c3184eada
 Author: Ranvir Singh Ranu <rranu@uwo.ca>
 Date:   Fri Oct 31 15:58:46 2025 -0400

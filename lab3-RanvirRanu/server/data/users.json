@@ -1,0 +1,12 @@
+[
+  {
+    "id": "admin",
+    "username": "admin",
+    "firstName": "Site",
+    "lastName": "Admin",
+    "passwordHash": "$2b$10$c2wIXGDzRKIxom8FZJ0VmeRY/njtzDUcbb.smt0HkXrspZXtz2ujS",
+    "role": "admin",
+    "mustChangePassword": false,
+    "audit": []
+  }
+]

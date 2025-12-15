@@ -1,103 +1,12 @@
 <!doctype html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <title>Lab3 — Signup & Grading (Simple)</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header><h1>Lab3 — Signup & Grading</h1></header>
-
-  <main>
-    <section class="panel">
-      <h2>Courses</h2>
-      <form id="courseForm">
-        <input name="termCode" placeholder="Term code (1259)" required />
-        <input name="courseName" placeholder="Course name" required />
-        <input name="section" placeholder="Section (1)" />
-        <button type="submit">Create Course</button>
-        <button type="button" id="refreshCourses">Refresh</button>
-      </form>
-      <div id="coursesArea"></div>
-      <div id="error" class="error"></div>
-    </section>
-
-    <section class="panel">
-      <h2>Members (select a course first)</h2>
-      <div id="selectedCourse">None</div>
-      <form id="memberForm">
-        <input name="memberId" placeholder="Member ID (8 chars)" required />
-        <input name="firstName" placeholder="First name" />
-        <input name="lastName" placeholder="Last name" />
-        <input name="role" placeholder="Role" />
-        <button type="submit">Add Member</button>
-        <button type="button" id="refreshMembers">Refresh</button>
-      </form>
-      <ul id="membersArea"></ul>
-    </section>
-
-    <section class="panel">
-      <h2>Signup Sheets</h2>
-      <form id="sheetForm">
-        <input name="assignmentName" placeholder="Assignment name" required />
-        <input name="notBefore" placeholder="notBefore (ms) optional" />
-        <input name="notAfter" placeholder="notAfter (ms) optional" />
-        <button type="submit">Create Sheet</button>
-        <button type="button" id="refreshSheets">Refresh</button>
-      </form>
-      <div id="sheetsArea"></div>
-    </section>
-
-    <section class="panel">
-      <h2>Slots</h2>
-      <form id="slotForm">
-        <input name="sheetId" placeholder="Sheet ID" required />
-        <input name="start" placeholder="Start (ms) required" required />
-        <input name="slotDuration" placeholder="Duration (minutes)" />
-        <input name="numSlots" placeholder="Number of slots" />
-        <input name="maxMembers" placeholder="Max members" />
-        <button type="submit">Add Slots</button>
-      </form>
-      <div id="slotsArea"></div>
-    </section>
-
-    <section class="panel">
-      <h2>Sign up / Remove</h2>
-      <form id="signupForm">
-        <input name="sheetId" placeholder="Sheet ID" required />
-        <input name="slotNumber" placeholder="Slot number (1..)" required />
-        <input name="memberId" placeholder="Member ID" required />
-        <button type="submit">Sign up</button>
-      </form>
-
-      <form id="removeSignupForm">
-        <input name="sheetId" placeholder="Sheet ID" required />
-        <input name="memberId" placeholder="Member ID" required />
-        <button type="submit">Remove signup</button>
-      </form>
-      <div id="signupMsg"></div>
-    </section>
-
-    <section class="panel">
-      <h2>Grading</h2>
-      <form id="slotMembersForm">
-        <input name="slotId" placeholder="Slot ID" />
-        <button type="button" id="listSlotMembers">List members</button>
-      </form>
-      <div id="slotMembersArea"></div>
-
-      <form id="gradeForm">
-        <input name="memberId" placeholder="Member ID" required />
-        <input name="sheetId" placeholder="Sheet ID" required />
-        <input name="grade" placeholder="Grade 0-999" required />
-        <input name="comment" placeholder="Comment" />
-        <button type="submit">Enter/Modify</button>
-      </form>
-      <div id="gradeMsg"></div>
-    </section>
-
-  </main>
-
-  <script src="lab3.js"></script>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lab 4 Sign-Up Sheets</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
